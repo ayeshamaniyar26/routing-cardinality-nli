@@ -13,8 +13,7 @@ The app is built using **Streamlit** and runs fully on CPU (no trained models re
 
 ## 🚀 Live Demo
 
-*(Add your Streamlit link here after deployment)*
-👉 https://your-app.streamlit.app
+👉 https://routing-cardinality-nli.streamlit.app/
 
 ---
 
